@@ -1,0 +1,55 @@
+h1 {
+ color:#5c5446;
+ font-family: "Papyrus", sans-serif;
+ text-align: center; 
+} 
+h2:nth-of-type(1) {
+ color:#c2b499;
+ font-family: "Papyrus", sans-serif; 
+} 
+h2:nth-of-type(2) {
+ color:#736151;
+ font-family: "Papyrus", sans-serif; 
+}
+h2:nth-of-type(3){
+ color:#4c6112;
+ font-family: "Papyrus", sans-serif; 
+}
+.immunity{ 
+ font-size: 18px;
+}
+.link1{
+ font-size:17px; 
+} 
+.canciones1{ 
+ font-size:17px;
+}
+.lista1{ 
+ font-size: 16px;
+}
+.sling{ 
+ font-size: 18px; 
+} 
+.link2{ 
+ font-size:17px; 
+} 
+.canciones2{
+ font-size:17px; 
+} 
+.lista2{ 
+ font-size: 16px; 
+} 
+.charm{
+ font-size: 18px;
+} 
+.link3{
+ font-size:17px; 
+} .canciones3{ 
+ font-size:17px; 
+} 
+.lista3{
+ font-size: 16px; 
+} 
+body{
+ background-color:#f5e7e6;
+}
